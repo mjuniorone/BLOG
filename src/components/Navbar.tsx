@@ -19,10 +19,10 @@ export default function Navbar() {
         <Link href="/" className="flex items-center space-x-2 group">
           <div className="flex items-center gap-2">
             <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-gradient-to-br from-primary to-primary/80 text-primary-foreground font-bold text-lg shadow-sm transition-transform group-hover:scale-105">
-              B
+              M
             </div>
             <span className="text-xl font-bold text-zinc-900 dark:text-zinc-50 hidden sm:inline-block">
-              Blog
+              Matthew
             </span>
           </div>
         </Link>
